@@ -1,0 +1,16 @@
+.DS_Store
+.env*
+!.env.example
+.venv/
+.coverage
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.egg-info/
+*.py[cod]
+build/
+dist/
+htmlcov/
+playwright-report/
+test-results/
